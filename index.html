@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  </head>
+  <body>
+    <h6 class="my-5 fw-bold text-center display-6">Simple ToDoApp</h6>
+    <div class="box_1 container col-md-6">
+      <div class="card_1">
+        <div class="card-body">
+          <label for="">your task</label>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="enter your task"
+            id="input_tasks"
+          />
+        </div>
+        <div class="d-grid my-2">
+          <button id="btn_tasks" class="btn btn-dark">Add Task</button>
+        </div>
+      </div>
+    </div>
+    <h6 class="my-5 fw-bold text-center display-6">List of Your Tasks</h6>
+    <div class="box_2 container col-md-7">
+      <div class="card_2">
+        <div class="card-body">
+          <div id="no_tasks" class="alert alert-danger">No Tasks Added Yet</div>
+          <div id="all_tasks"></div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/main.js" ;></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
