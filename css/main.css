@@ -49,6 +49,7 @@
 .box_2 .card_2 .card-body .alert {
   width: 97%;
   margin: 14px auto;
+  cursor: pointer;
 }
 #all_tasks i {
   font-size: 18px;
@@ -56,4 +57,14 @@
 }
 .none {
   display: none;
+}
+.checked {
+  background-color: #333 !important;
+  text-decoration: line-through;
+}
+.counter {
+  color: white;
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
 }

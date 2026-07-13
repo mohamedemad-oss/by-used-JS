@@ -21,6 +21,7 @@
             id="input_tasks"
           />
         </div>
+        <span id="validation_message" class="text-danger"></span>
         <div class="d-grid my-2">
           <button id="btn_tasks" class="btn btn-dark">Add Task</button>
         </div>
@@ -29,6 +30,19 @@
     <h6 class="my-5 fw-bold text-center display-6">List of Your Tasks</h6>
     <div class="box_2 container col-md-7">
       <div class="card_2">
+        <div class="counter my-2">
+          <span id="Total_Checked"></span>
+          <span id="Checked_Tasks"></span>
+          <span id="UnChecked_Tasks"></span>
+        </div>
+        <div class="d-grid">
+          <button
+            id="button_delete_all"
+            class="d-none btn btn-danger my-3 mx-3"
+          >
+            Remove All
+          </button>
+        </div>
         <div class="card-body">
           <div id="no_tasks" class="alert alert-danger">No Tasks Added Yet</div>
           <div id="all_tasks"></div>
